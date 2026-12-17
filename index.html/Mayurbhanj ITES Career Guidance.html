@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mayurbhanj ITES Career Guidance</title>
+<meta name="claude:search" content="A career guidance website for students who finish an ITES (IT Enabled Services) vocational course in Mayurbhanj, Odisha. It shows a pathway diagram of jobs, further study, government jobs and self-employment, a step-by-step roadmap, and official reference links. Illustrated with forest hills and a computer desk in deep green, turmeric and laterite red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@500;700;800&family=Noto+Sans:wght@400;600&family=Noto+Sans+Oriya:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1f18);--ink:light-dark(#13211b,#eef4ef);--soft:light-dark(#4a5a52,#b5c6bc);
+--forest:#0f3b2e;--leaf:#1d5c46;--sun:#f0b429;--red:#c4502a;
+--card:light-dark(#f4f7f2,#12302a);--line:light-dark(#d9e2db,#24483d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Mukta,"Noto Sans",sans-serif;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+.scroll{overflow-x:auto}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--forest);color:#fff;padding-inline:max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:60px}
+nav b{font:800 19px Mukta,sans-serif;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto}
+nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:#dfeee6}
+nav .scroll a:hover,nav .scroll a:focus-visible{background:#ffffff1f;color:#fff}
+@media(max-width:820px){nav .in{flex-wrap:wrap;gap:0;padding-block:6px}nav .scroll{margin-left:0;width:100%}}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* hero */
+.hero{background:var(--forest);color:#fff;padding-bottom:0;position:relative}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:800;color:#fff}
+.hero .od{font:600 19px "Noto Sans Oriya",sans-serif;color:var(--sun);margin-bottom:14px}
+.hero p{color:#d3e6dc;font-size:18px}
+.hero .txt{padding-bottom:clamp(32px,5vw,72px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--sun);color:#1b1405;font-weight:600;text-decoration:none}
+.btn.o{background:transparent;color:#fff;border:2px solid #ffffff66}
+.hero svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}}
+
+/* quick facts strip */
+.strip{background:var(--sun);color:#1b1405;padding-block:22px}
+.strip .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip div b{display:block;font:800 26px Mukta,sans-serif;line-height:1.1}
+.strip div span{font-size:15px}
+@media(max-width:700px){.strip .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* pathway diagram */
+.map{margin-top:28px}
+.map svg{display:block;width:100%;min-width:640px;height:auto}
+.map text{font-family:"Noto Sans",sans-serif}
+
+/* path cards */
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:28px}
+.pc{background:var(--card);border-radius:16px;padding:22px 22px 18px;border:1px solid var(--line)}
+.pc .ic{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px}
+.pc ul{margin:0;padding-left:20px}
+.pc li{margin-bottom:8px}
+.pc li b{font-weight:600}
+
+/* jobs */
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:26px}
+.job{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.job svg{width:72px;height:72px}
+.job p{margin:0;color:var(--soft);font-size:15.5px}
+.job .w{display:inline-block;margin-top:8px;font-size:13.5px;font-weight:600;color:var(--red)}
+
+/* study ladder */
+.ladder{display:grid;gap:12px;margin-top:26px}
+.rung{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center}
+.rung span{font:700 16px Mukta,sans-serif}
+.bar{background:var(--leaf);color:#fff;border-radius:10px;padding:12px 16px;font-size:15.5px}
+@media(max-width:600px){.rung{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* gov */
+.gov{background:var(--forest);color:#fff}
+.gov .lead{color:#cfe3d8}
+.govg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.govg div{background:#ffffff12;border:1px solid #ffffff26;border-radius:14px;padding:18px}
+.govg b{display:block;font:700 20px Mukta,sans-serif;color:var(--sun)}
+.tip{margin-top:22px;background:var(--sun);color:#1b1405;border-radius:12px;padding:16px 20px;font-weight:600;max-width:760px}
+
+/* roadmap */
+.road{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;counter-reset:s}
+.road li{position:relative;padding:58px 18px 10px 0;counter-increment:s}
+.road li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:800 20px Mukta,sans-serif;z-index:1}
+.road li::after{content:"";position:absolute;top:21px;left:44px;right:0;height:3px;background:var(--sun)}
+.road li:last-child::after{display:none}
+.road b{display:block;font:700 19px Mukta,sans-serif;margin-bottom:4px}
+.road p{font-size:15.5px;color:var(--soft)}
+
+/* local */
+.local{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.local ul{padding-left:20px}
+.local li{margin-bottom:10px}
+@media(max-width:760px){.local{grid-template-columns:minmax(0,1fr)}}
+
+/* refs */
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:24px}
+.refs a{display:block;text-decoration:none;padding:16px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);min-height:44px}
+.refs a:hover,.refs a:focus-visible{border-color:var(--red)}
+.refs b{display:block;font-weight:600}
+.refs small{display:block;color:var(--soft);font-size:14px}
+.refs .u{color:var(--red);font-size:13.5px;overflow-wrap:anywhere}
+.cat{font:700 18px Mukta,sans-serif;margin:28px 0 0}
+
+footer{background:#0a2a20;color:#c6dbd0;font-size:14.5px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer b{color:#fff;font:800 20px Mukta,sans-serif}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="in">
+    <b>Mayurbhanj ITES</b>
+    <div class="scroll">
+      <a href="#paths">Pathways</a>
+      <a href="#jobs">Jobs</a>
+      <a href="#study">Further study</a>
+      <a href="#gov">Govt jobs</a>
+      <a href="#self">Self-employment</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#local">In Mayurbhanj</a>
+      <a href="#links">Links</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in">
+    <div class="txt">
+      <div class="od">ମୟୂରଭଞ୍ଜ ITES କ୍ୟାରିୟର ମାର୍ଗଦର୍ଶନ</div>
+      <h1>Mayurbhanj ITES Career Guidance</h1>
+      <p>Finished your IT Enabled Services vocational course? You have four strong roads ahead: a job, more study, a government post, or your own small business. This guide shows each one and where to start in Mayurbhanj.</p>
+      <div class="btns">
+        <a class="btn" href="#paths">See the career map</a>
+        <a class="btn o" href="#roadmap">Step-by-step plan</a>
+      </div>
+    </div>
+    <!-- Hero illustration: Similipal hills at dusk, a desk with a computer -->
+    <svg viewBox="0 0 640 440" role="img" aria-label="Illustration of the Similipal hills behind a student's desk with a computer, keyboard and certificate">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5c46"/><stop offset="1" stop-color="#f0b429" stop-opacity=".55"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f6ff"/><stop offset="1" stop-color="#9fd0ee"/></linearGradient>
+      </defs>
+      <rect width="640" height="440" fill="url(#sky)"/>
+      <circle cx="500" cy="150" r="46" fill="#f6c84c"/>
+      <path d="M0 230 C90 170 150 190 220 150 C300 110 360 170 430 140 C520 100 580 150 640 130 V440 H0Z" fill="#2f7a5c" opacity=".55"/>
+      <path d="M0 270 C80 220 170 250 250 210 C330 175 400 230 480 200 C560 175 610 210 640 200 V440 H0Z" fill="#1f6249"/>
+      <!-- sal trees -->
+      <g fill="#123f30">
+        <path d="M40 300 q22-70 44 0z"/><rect x="59" y="296" width="6" height="22"/>
+        <path d="M95 292 q26-84 52 0z"/><rect x="118" y="288" width="6" height="26"/>
+        <path d="M520 285 q24-76 48 0z"/><rect x="541" y="281" width="6" height="24"/>
+        <path d="M575 296 q20-62 40 0z"/><rect x="592" y="292" width="6" height="20"/>
+      </g>
+      <path d="M0 318 C140 296 300 312 640 300 V440 H0Z" fill="#0f3b2e"/>
+      <!-- desk -->
+      <rect x="110" y="352" width="440" height="18" rx="4" fill="#a3542f"/>
+      <rect x="110" y="366" width="440" height="6" fill="#7a3a1d"/>
+      <rect x="130" y="370" width="14" height="70" fill="#7a3a1d"/><rect x="516" y="370" width="14" height="70" fill="#7a3a1d"/>
+      <!-- monitor -->
+      <rect x="230" y="200" width="210" height="140" rx="10" fill="#1b2422"/>
+      <rect x="242" y="212" width="186" height="112" rx="4" fill="url(#scr)"/>
+      <rect x="254" y="226" width="90" height="10" rx="3" fill="#0f3b2e"/>
+      <rect x="254" y="244" width="160" height="7" rx="3" fill="#5c8ea8"/>
+      <rect x="254" y="258" width="140" height="7" rx="3" fill="#5c8ea8"/>
+      <rect x="254" y="278" width="36" height="34" rx="3" fill="#c4502a"/>
+      <rect x="296" y="290" width="36" height="22" rx="3" fill="#f0b429"/>
+      <rect x="338" y="270" width="36" height="42" rx="3" fill="#1d5c46"/>
+      <rect x="380" y="284" width="36" height="28" rx="3" fill="#5c8ea8"/>
+      <rect x="322" y="340" width="26" height="12" fill="#1b2422"/>
+      <!-- keyboard -->
+      <rect x="250" y="346" width="170" height="10" rx="3" fill="#dfe5e2"/>
+      <!-- headset -->
+      <path d="M470 346 a22 22 0 0 1 44 0" fill="none" stroke="#1b2422" stroke-width="6"/>
+      <rect x="464" y="338" width="12" height="16" rx="4" fill="#c4502a"/><rect x="508" y="338" width="12" height="16" rx="4" fill="#c4502a"/>
+      <!-- certificate -->
+      <g transform="rotate(-6 170 320)">
+        <rect x="130" y="296" width="86" height="58" rx="3" fill="#fff8e6"/>
+        <rect x="142" y="306" width="60" height="6" rx="2" fill="#0f3b2e"/>
+        <rect x="142" y="318" width="48" height="4" rx="2" fill="#a8b3ad"/>
+        <rect x="142" y="326" width="54" height="4" rx="2" fill="#a8b3ad"/>
+        <circle cx="198" cy="340" r="8" fill="#c4502a"/>
+      </g>
+      <text x="173" y="292" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif" font-weight="600">ITES certificate</text>
+      <text x="335" y="194" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif" font-weight="600">Data entry, Excel, Tally</text>
+      <text x="492" y="320" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif" font-weight="600">BPO support</text>
+      <text x="560" y="232" text-anchor="middle" font-size="12" fill="#e7f2ec" font-family="Noto Sans,sans-serif">Similipal hills</text>
+    </svg>
+  </div>
+</header>
+
+<section class="strip" aria-label="Four career roads">
+  <div class="in">
+    <div><b>Work</b><span>Office, bank, BPO and remote jobs</span></div>
+    <div><b>Study</b><span>Class 12, diploma, BCA, B.Com, certificates</span></div>
+    <div><b>Govt jobs</b><span>OSSSC, SSC, banks, railways, post</span></div>
+    <div><b>Own business</b><span>CSC, cyber café, DTP, freelancing</span></div>
+  </div>
+</section>
+
+<section class="band" id="paths">
+  <div class="in">
+    <h2>Your career map after ITES</h2>
+    <p class="lead">Every road starts from the same skills you learned: computer basics, typing, MS Office, internet and communication. Pick one road to start, and you can switch later.</p>
+    <div class="map scroll">
+      <svg viewBox="0 0 1000 470" role="img" aria-label="Diagram: ITES course leads to four paths. Jobs, further study, government jobs and self-employment, each with example outcomes">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4502a"/></marker></defs>
+        <!-- centre -->
+        <rect x="20" y="185" width="190" height="100" rx="16" fill="#0f3b2e"/>
+        <text x="115" y="228" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">ITES course</text>
+        <text x="115" y="254" text-anchor="middle" fill="#f0b429" font-size="14">Computer, typing, Office</text>
+        <!-- arrows -->
+        <g fill="none" stroke="#c4502a" stroke-width="3" marker-end="url(#ar)">
+          <path d="M210 215 C260 215 260 62 318 62"/>
+          <path d="M210 230 C270 230 270 180 318 180"/>
+          <path d="M210 245 C270 245 270 296 318 296"/>
+          <path d="M210 260 C260 260 260 412 318 412"/>
+        </g>
+        <!-- path boxes -->
+        <g font-size="17" font-weight="700">
+          <rect x="320" y="30" width="200" height="64" rx="12" fill="#f0b429"/><text x="420" y="68" text-anchor="middle" fill="#1b1405">Get a job</text>
+          <rect x="320" y="148" width="200" height="64" rx="12" fill="#1d5c46"/><text x="420" y="186" text-anchor="middle" fill="#fff">Study further</text>
+          <rect x="320" y="264" width="200" height="64" rx="12" fill="#c4502a"/><text x="420" y="302" text-anchor="middle" fill="#fff">Government job</text>
+          <rect x="320" y="380" width="200" height="64" rx="12" fill="#5c8ea8"/><text x="420" y="418" text-anchor="middle" fill="#fff">Self-employment</text>
+        </g>
+        <g stroke="#a8b3ad" stroke-width="2" stroke-dasharray="4 5">
+          <line x1="520" y1="62" x2="560" y2="62"/><line x1="520" y1="180" x2="560" y2="180"/><line x1="520" y1="296" x2="560" y2="296"/><line x1="520" y1="412" x2="560" y2="412"/>
+        </g>
+        <g font-size="15" fill="currentColor">
+          <text x="568" y="52">Data entry operator · BPO / call centre</text>
+          <text x="568" y="76">Back office · MIS / Excel · Billing with Tally</text>
+          <text x="568" y="170">Class 12 or diploma → BCA, B.Sc IT, B.Com, BBA</text>
+          <text x="568" y="194">Certificates: Tally, Excel, DCA/PGDCA, typing</text>
+          <text x="568" y="286">OSSSC clerk / DEO · SSC CHSL (LDC, DEO)</text>
+          <text x="568" y="310">Banks · Railways · Postal department</text>
+          <text x="568" y="402">CSC or cyber café · DTP and printing shop</text>
+          <text x="568" y="426">Freelance typing · Funding: Mudra, PMEGP</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="jobs" style="background:var(--card)">
+  <div class="in">
+    <h2>Jobs you can apply for</h2>
+    <p class="lead">These roles hire straight after an ITES course. Good typing speed, MS Excel and polite communication matter more than marks.</p>
+    <div class="jobs" id="jobList"></div>
+  </div>
+</section>
+
+<section class="band" id="study">
+  <div class="in">
+    <h2>Further study builds a higher ceiling</h2>
+    <p class="lead">More study opens supervisor, IT and accounts roles later. The ladder below goes from quick certificates at the bottom to degrees at the top.</p>
+    <div class="ladder" id="ladder"></div>
+    <div class="paths">
+      <div class="pc">
+        <div class="ic" style="background:#f0b42933"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c4502a" stroke-width="2"><path d="M3 8l9-5 9 5-9 5z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/></svg></div>
+        <h3>Degree options</h3>
+        <ul><li><b>BCA</b> or <b>B.Sc IT / CS</b> for software and IT support</li><li><b>B.Com with computers</b> for accounts and banking</li><li><b>BBA</b> for office management</li></ul>
+      </div>
+      <div class="pc">
+        <div class="ic" style="background:#1d5c4626"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1d5c46" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Short certificates</h3>
+        <ul><li>Tally Prime with GST, Advanced Excel</li><li>DCA / PGDCA, NIELIT CCC</li><li>Typing in English and Odia, digital marketing, basic coding</li></ul>
+      </div>
+      <div class="pc">
+        <div class="ic" style="background:#5c8ea826"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6f88" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>
+        <h3>Free government training</h3>
+        <ul><li>NSQF courses under Skill India</li><li>Skilled in Odisha courses run by the state skill department</li><li>PMKVY short-term training with certification</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band gov" id="gov">
+  <div class="in">
+    <h2>Government jobs</h2>
+    <p class="lead">Data Entry Operator and clerk posts are filled through exams. Watch the official sites below for notifications and age limits.</p>
+    <div class="govg">
+      <div><b>OSSSC</b>Odisha clerk, junior assistant and DEO posts</div>
+      <div><b>District offices</b>Contract DEO posts in Mayurbhanj collectorate and blocks</div>
+      <div><b>SSC CHSL</b>Central LDC, JSA and DEO posts after Class 12</div>
+      <div><b>Banks</b>Clerk posts through IBPS and SBI</div>
+      <div><b>Railways</b>Clerk and typist posts through RRB NTPC</div>
+      <div><b>Post office</b>Gramin Dak Sevak and postal assistant posts</div>
+    </div>
+    <div class="tip">A typing speed certificate helps a lot. Many DEO and clerk posts include a skill test, so practise English and Odia typing every day.</div>
+  </div>
+</section>
+
+<section class="band" id="self">
+  <div class="in">
+    <h2>Be your own boss</h2>
+    <p class="lead">Many villages in Mayurbhanj still need someone to fill online forms, print documents and help with government services. That can be you.</p>
+    <div class="paths">
+      <div class="pc">
+        <div class="ic" style="background:#c4502a22"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c4502a" stroke-width="2"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>CSC or cyber café</h3>
+        <p>Register as a Common Service Centre (VLE) to offer Aadhaar-linked services, bill payments, applications and certificates.</p>
+      </div>
+      <div class="pc">
+        <div class="ic" style="background:#f0b42933"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a87708" stroke-width="2"><rect x="6" y="3" width="12" height="6"/><rect x="3" y="9" width="18" height="8" rx="2"/><rect x="7" y="14" width="10" height="7"/></svg></div>
+        <h3>DTP and printing shop</h3>
+        <p>Odia and English DTP, photocopy, lamination, ID cards and wedding cards near schools, colleges and block offices.</p>
+      </div>
+      <div class="pc">
+        <div class="ic" style="background:#1d5c4626"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1d5c46" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Freelance work</h3>
+        <p>Data entry, typing, form-filling and Excel work for local shops, schools and offices, or online clients.</p>
+      </div>
+      <div class="pc">
+        <div class="ic" style="background:#5c8ea826"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6f88" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4.5a2 2 0 000 4h3a2 2 0 010 4H9M12 6v2M12 16v2"/></svg></div>
+        <h3>Funding help</h3>
+        <p><b>Mudra loans</b> for small businesses without collateral, and <b>PMEGP</b> with a government subsidy on the project cost. Ask your bank branch or the District Industries Centre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="roadmap" style="background:var(--card)">
+  <div class="in">
+    <h2>Your step-by-step plan</h2>
+    <p class="lead">Follow these steps in order in the months after your course.</p>
+    <ol class="road">
+      <li><b>Get your papers ready</b><p>ITES certificate, marksheets, Aadhaar, caste and residence certificates, photos.</p></li>
+      <li><b>Register for jobs</b><p>Sign up at the Employment Exchange and on the NCS portal. Make a one-page resume.</p></li>
+      <li><b>Sharpen skills</b><p>Reach 30–40 words a minute typing. Practise Excel and Tally. Take a free certificate course.</p></li>
+      <li><b>Apply widely</b><p>Attend job fairs, apply to private jobs and watch for OSSSC and SSC notices.</p></li>
+      <li><b>Keep growing</b><p>Study part-time while you work, or start a small service shop with a Mudra loan.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="local">
+  <div class="in local">
+    <div>
+      <h2>Where to start in Mayurbhanj</h2>
+      <ul>
+        <li><b>District Employment Exchange, Baripada.</b> Register, get job news and career counselling.</li>
+        <li><b>Job fairs</b> run by the state skill department and the National Career Service (NCS).</li>
+        <li><b>Placement cell</b> of your school, college or ITI.</li>
+        <li><b>Block and CSC offices</b> for news on local contract jobs.</li>
+      </ul>
+      <p class="lead">Check the Mayurbhanj district website regularly for recruitment notices.</p>
+    </div>
+    <svg viewBox="0 0 420 300" role="img" aria-label="Illustration of Baripada town: employment exchange office, job fair tent and an ITI building">
+      <rect width="420" height="300" rx="18" fill="#0f3b2e"/>
+      <path d="M0 200 C100 170 200 190 420 165 V282 a18 18 0 0 1-18 18 H18 a18 18 0 0 1-18-18z" fill="#1d5c46"/>
+      <circle cx="350" cy="60" r="26" fill="#f0b429"/>
+      <!-- office -->
+      <rect x="30" y="110" width="130" height="110" fill="#efe4cf"/>
+      <path d="M22 112 L95 70 L168 112z" fill="#c4502a"/>
+      <g fill="#5c8ea8"><rect x="45" y="130" width="22" height="22"/><rect x="84" y="130" width="22" height="22"/><rect x="123" y="130" width="22" height="22"/></g>
+      <rect x="82" y="172" width="26" height="48" fill="#7a3a1d"/>
+      <text x="95" y="244" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif">Employment exchange</text>
+      <!-- tent -->
+      <path d="M190 220 L245 135 L300 220z" fill="#f0b429"/>
+      <path d="M245 135 L262 220 H228z" fill="#c4502a"/>
+      <text x="245" y="244" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif">Job fair</text>
+      <!-- ITI -->
+      <rect x="315" y="140" width="80" height="80" fill="#dfe5e2"/>
+      <rect x="315" y="132" width="80" height="12" fill="#5c8ea8"/>
+      <g fill="#1d5c46"><rect x="325" y="156" width="16" height="16"/><rect x="347" y="156" width="16" height="16"/><rect x="369" y="156" width="16" height="16"/></g>
+      <rect x="345" y="186" width="20" height="34" fill="#7a3a1d"/>
+      <text x="355" y="244" text-anchor="middle" font-size="13" fill="#fff" font-family="Noto Sans,sans-serif">ITI placement cell</text>
+      <text x="210" y="280" text-anchor="middle" font-size="14" fill="#f0b429" font-family="Mukta,sans-serif" font-weight="700">Baripada</text>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="links" style="background:var(--card)">
+  <div class="in">
+    <h2>Reference links</h2>
+    <p class="lead">Official websites for registration, training, exams and funding. Always apply through official sites only and never pay an agent for a government job.</p>
+    <div id="refs"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div><b>Mayurbhanj ITES Career Guidance</b><br>A guide for ITES vocational students of Mayurbhanj district, Odisha.</div>
+    <div>Information is general guidance. Check eligibility, dates and fees on the official websites.<br><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+{
+const ic={
+ deo:'<rect x="8" y="14" width="56" height="38" rx="5" fill="#1b2422"/><rect x="13" y="19" width="46" height="28" fill="#cfe8f6"/><rect x="18" y="24" width="24" height="4" fill="#0f3b2e"/><rect x="18" y="32" width="34" height="3" fill="#5c8ea8"/><rect x="18" y="38" width="28" height="3" fill="#5c8ea8"/><rect x="20" y="56" width="32" height="6" rx="2" fill="#c4502a"/>',
+ bpo:'<circle cx="36" cy="30" r="14" fill="#f0b429"/><path d="M18 34 a18 18 0 0 1 36 0" fill="none" stroke="#1b2422" stroke-width="5"/><rect x="13" y="30" width="9" height="14" rx="3" fill="#c4502a"/><rect x="50" y="30" width="9" height="14" rx="3" fill="#c4502a"/><path d="M14 62 c4-10 12-14 22-14s18 4 22 14z" fill="#1d5c46"/>',
+ back:'<rect x="10" y="10" width="52" height="52" rx="6" fill="#fff" stroke="#1d5c46" stroke-width="3"/><path d="M10 26h52M10 42h52M28 10v52M46 10v52" stroke="#1d5c46" stroke-width="2"/><rect x="30" y="28" width="14" height="12" fill="#f0b429"/>',
+ front:'<rect x="8" y="38" width="56" height="22" rx="4" fill="#a3542f"/><circle cx="36" cy="22" r="10" fill="#c4502a"/><path d="M22 40 c2-8 8-10 14-10s12 2 14 10z" fill="#0f3b2e"/><rect x="40" y="30" width="18" height="8" rx="2" fill="#5c8ea8"/>',
+ csc:'<path d="M8 30 L36 10 L64 30 V62 H8z" fill="#efe4cf"/><path d="M4 32 L36 8 L68 32" fill="none" stroke="#c4502a" stroke-width="5"/><rect x="18" y="36" width="36" height="14" fill="#1d5c46"/><text x="36" y="47" font-size="10" fill="#fff" text-anchor="middle" font-family="sans-serif" font-weight="700">CSC</text><rect x="30" y="52" width="12" height="10" fill="#7a3a1d"/>',
+ ai:'<rect x="10" y="12" width="52" height="38" rx="5" fill="#5c8ea8"/><rect x="16" y="18" width="18" height="14" fill="#fff"/><rect x="38" y="18" width="18" height="14" fill="#fff"/><path d="M18 30l4-6 4 4 3-3 4 5z" fill="#1d5c46"/><path d="M40 24h14M40 28h10" stroke="#c4502a" stroke-width="2"/><circle cx="52" cy="54" r="10" fill="#f0b429"/><path d="M47 54l4 4 6-7" stroke="#1b1405" stroke-width="2.5" fill="none"/>'
+};
+const jobs=[
+ ['deo','Data Entry / Computer Operator','Type and update records in offices, banks, hospitals and government departments.','Offices, banks, hospitals'],
+ ['bpo','BPO customer care','Call centre agent, or chat and email support for customers.','Bhubaneswar, Kolkata, remote'],
+ ['back','Back office and MIS assistant','Excel reports, billing and accounts work using Tally.','Shops, firms, agencies'],
+ ['front','Front office and office assistant','Receptionist, visitor desk, files and phone calls.','Hotels, clinics, schools'],
+ ['csc','CSC / Odisha One centre staff','Help citizens with online forms, certificates and e-services.','Blocks and villages'],
+ ['ai','Data annotation and moderation','Label images and text, or check online content. Often remote.','Work from home']
+];
+document.getElementById('jobList').innerHTML=jobs.map(j=>`<div class="job"><svg viewBox="0 0 72 72" aria-hidden="true">${ic[j[0]]}</svg><div><h3>${j[1]}</h3><p>${j[2]}</p><span class="w">Where: ${j[3]}</span></div></div>`).join('');
+
+const lad=[
+ ['Degree','BCA, B.Sc IT/CS, B.Com with computers, BBA',100],
+ ['Class 12 / Diploma','Higher Secondary or a polytechnic diploma',78],
+ ['Diploma course','DCA or PGDCA',58],
+ ['Certificates','Tally Prime with GST, Advanced Excel, CCC, typing',40]
+];
+document.getElementById('ladder').innerHTML=lad.map(l=>`<div class="rung"><span>${l[0]}</span><div class="bar" style="width:${l[2]}%">${l[1]}</div></div>`).join('');
+
+const refs=[
+ ['Jobs and registration',[
+  ['National Career Service (NCS)','Jobs, job fairs and career counselling','https://www.ncs.gov.in'],
+  ['Mayurbhanj district: Employment','District employment office details','https://mayurbhanj.odisha.gov.in/en/departments/employment'],
+  ['Mayurbhanj recruitment notices','District job notices and results','https://mayurbhanj.odisha.gov.in/en/notice/recruitment/archive-recruitment'],
+  ['Directorate of Employment, Odisha','Employment exchanges in Odisha','https://sdte.odisha.gov.in/directorate/directorate-employment']]],
+ ['Skills and training',[
+  ['Skill India Digital Hub','Free NSQF courses and certificates','https://www.skillindiadigital.gov.in'],
+  ['PMKVY','Pradhan Mantri Kaushal Vikas Yojana','https://www.pmkvyofficial.org'],
+  ['Skill Development & Technical Education, Odisha','State skill programmes including Skilled in Odisha','https://sdte.odisha.gov.in/en'],
+  ['NIELIT','CCC and other computer certificates','https://www.nielit.gov.in']]],
+ ['Government job exams',[
+  ['OSSSC','Odisha Sub-ordinate Staff Selection Commission','https://www.osssc.gov.in'],
+  ['Staff Selection Commission (SSC)','SSC CHSL for LDC, JSA and DEO','https://ssc.gov.in'],
+  ['IBPS','Bank clerk recruitment','https://www.ibps.in'],
+  ['India Post GDS','Gramin Dak Sevak online application','https://indiapostgdsonline.gov.in']]],
+ ['Self-employment and funding',[
+  ['Common Service Centres (CSC)','Become a Village Level Entrepreneur','https://csc.gov.in'],
+  ['Mudra','Pradhan Mantri Mudra Yojana loans','https://www.mudra.org.in'],
+  ['PMEGP on myScheme','Eligibility and how to apply','https://www.myscheme.gov.in/schemes/pmegp'],
+  ['Udyam Registration','Free MSME registration for your business','https://udyamregistration.gov.in']]]
+];
+document.getElementById('refs').innerHTML=refs.map(c=>`<h3 class="cat">${c[0]}</h3><div class="refs">${c[1].map(r=>`<a href="${r[2]}" target="_blank" rel="noopener"><b>${r[0]}</b><small>${r[1]}</small><span class="u">${r[2].replace('https://','')}</span></a>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
